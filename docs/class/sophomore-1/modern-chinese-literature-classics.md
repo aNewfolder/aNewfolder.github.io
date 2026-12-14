@@ -5,6 +5,24 @@
 
 ---
 
+## 讲义下载
+
+> 智云课堂总结讲义（PDF），按课次排列，点击下载。
+
+- [第1讲 新文化运动与中国文学的现代变革（2026-09-16）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/modern-chinese-literature-classics/L01_20260916.pdf)
+- [第2讲 鲁迅的文学创作（上）（2026-09-23）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/modern-chinese-literature-classics/L02_20260923.pdf)
+- [第3讲 鲁迅的文学创作（下）（2026-09-30）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/modern-chinese-literature-classics/L03_20260930.pdf)
+- [第4讲 郁达夫的小说创作（2026-10-10）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/modern-chinese-literature-classics/L04_20261010.pdf)
+- [第5讲 废名的小说《桥》（2026-10-14）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/modern-chinese-literature-classics/L05_20261014.pdf)
+- [第6讲 沈从文的小说《边城》（2026-10-21）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/modern-chinese-literature-classics/L06_20261021.pdf)
+- [第7讲 徐志摩的诗歌和散文（2026-10-28）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/modern-chinese-literature-classics/L07_20261028.pdf)
+- [第8讲 茅盾的小说《子夜》（2026-11-04）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/modern-chinese-literature-classics/L08_20261104.pdf)
+- [第9讲 激情与欲望的牢笼：曹禺的《雷雨》与《原野》（2026-11-11）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/modern-chinese-literature-classics/L09_20261111.pdf)
+- [第10讲 乡间的生死与女性的哀歌：萧红的《生死场》（2026-11-18）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/modern-chinese-literature-classics/L10_20261118.pdf)
+- [第11讲 老舍的国民性与人性书写：从《猫城记》到《骆驼祥子》（2026-11-25）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/modern-chinese-literature-classics/L11_20261125.pdf)
+- [第12讲 魔都上海的摩登创作：施蛰存的小说（2026-12-02）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/modern-chinese-literature-classics/L12_20261202.pdf)
+- [第13讲 雅俗之间的苍凉传奇：张爱玲的小说（2026-12-09）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/modern-chinese-literature-classics/L13_20261209.pdf)
+
 ## 秋一周
 - 课堂展示和讨论占 40%
 - 期末小论文 60%（手写，3000 字以上）（具身性会有权重）（可以跳开阅读材料，可以有文学家之间的比较，是开放的，与材料有关即可）
@@ -126,6 +144,9 @@
 - **佛教的内容**
 
 
+
+
+
 ## 秋六周：沈从文《边城》
 - 凤凰已经成为了文青的旅游胜地。
 - 祖父本来官也挺大的，但是 31 岁就死了。
@@ -136,6 +157,13 @@
 - 追求学生张兆和，追到了之后转头就开始写《边城》，体现出他在婚姻关系中好像不是特别美满
 
 
+
+
+
+
+
+
+
 ## 秋七周：徐志摩的诗歌和散文
 
 ## 秋八周：茅盾《子夜》
@@ -143,3 +171,12 @@
 - 开始更多做批评和翻译，写小说完全是因为后来政治受挫
 - 自然主义：又黄又暴力，用科学的生理的思维去分析人性
 - 后来认为文学不仅要表现人生，同时要积极引导人生，指示“未来的希望，把新信仰灌到人心中”
+
+## 冬五周：张爱玲
+- **把与 AI 的交互过程通过一个小文章交代出来**（作为附录）
+- 最好关联课上没提到的作品，能关联最好，只要我们课上的材料是研究重点（之一）
+- 字数 3000-20000（服从论述）
+
+- 对人性高度极端化和畸形化，跟短剧有共同的逻辑
+- 沦陷区文学（抗日战争期间）
+- 

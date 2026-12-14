@@ -22,6 +22,11 @@
 <div class="update-log-list" markdown>
 
 <div class="update-log-card" markdown>
+<div class="update-log-date">2026-12-14</div>
+<div class="update-log-content">大二上 7 门课程页顶部新增「讲义下载」：93 份智云课堂总结讲义 PDF 托管腾讯云 COS、按课次列出；顺带提交英语演讲 Week 12、文学课笔记与琴房、阅读、体育等本地记录。</div>
+</div>
+
+<div class="update-log-card" markdown>
 <div class="update-log-date">2026-11-26</div>
 <div class="update-log-content">即兴伴奏《前进》11.26 Lesson 9 插入《裹着心的光》全谱 7 页（图床链接，按页码排序）；顺带提交琴房记录（11.25、11.26）。</div>
 </div>

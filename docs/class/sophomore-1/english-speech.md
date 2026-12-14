@@ -147,3 +147,25 @@ one hundred years later
 I have a dream
 
 ## Week 11
+
+## Week 12
+期末要求：
+- 3-min
+- no-PPT，picture or charts are fine
+- a punch line is recommended, and bring it up once again at the conclusion
+- 准备 2 min 45 s 左右就可以，现场调控
+- 如果没时间 1 个 argument 也可以，但是要 develop very well
+- 要有 counterargument
+- 组内全部满分，组外 75 分为下限，90 分以上比较好
+- 可以 story-driven
+
+
+no time to enjoy 
+shallow faced-paced common  short videos  prefer fragmented 
+
+losing interest 
+
+did have interest did not 
+did short
+
+sharpen mind keep critical

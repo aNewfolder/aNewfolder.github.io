@@ -5,6 +5,36 @@
 
 ---
 
+## 讲义下载
+
+> 智云课堂总结讲义（PDF），按课次排列，点击下载。
+
+- [第1讲 真空静电场：库仑定律与电场强度（2026-09-15）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/university-physics-a2/L01_20260915.pdf)
+- [第2讲 电通量与高斯定理（2026-09-17）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/university-physics-a2/L02_20260917.pdf)
+- [第3讲 环路定理与静电势（2026-09-20）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/university-physics-a2/L03_20260920.pdf)
+- [第4讲 导体的静电平衡与静电屏蔽（2026-09-22）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/university-physics-a2/L04_20260922.pdf)
+- [第5讲 电容器与电介质（2026-09-24）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/university-physics-a2/L05_20260924.pdf)
+- [第6讲 静电场的能量与静电力（2026-09-29）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/university-physics-a2/L06_20260929.pdf)
+- [第7讲 稳恒电流与RC暂态（2026-10-08）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/university-physics-a2/L07_20261008.pdf)
+- [第8讲 稳恒磁场与毕奥-萨伐尔定律（2026-10-13）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/university-physics-a2/L08_20261013.pdf)
+- [第9讲 磁高斯定理与安培环路定理（2026-10-15）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/university-physics-a2/L09_20261015.pdf)
+- [第10讲 安培力洛伦兹力与霍尔效应（2026-10-20）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/university-physics-a2/L10_20261020.pdf)
+- [第11讲 磁介质磁化与铁磁质（2026-10-22）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/university-physics-a2/L11_20261022.pdf)
+- [第12讲 电磁感应与法拉第定律（2026-10-27）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/university-physics-a2/L12_20261027.pdf)
+- [第13讲 动生电动势与感生电动势（2026-10-29）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/university-physics-a2/L13_20261029.pdf)
+- [第14讲 自感互感与磁场能量（2026-11-03）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/university-physics-a2/L14_20261103.pdf)
+- [第15讲 期中复习习题课（2026-11-05）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/university-physics-a2/L15_20261105.pdf)
+- [第16讲 位移电流麦克斯韦方程组与电磁波（2026-11-10）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/university-physics-a2/L16_20261110.pdf)
+- [第17讲 期中复习电磁学公式与典型例题（2026-11-12）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/university-physics-a2/L17_20261112.pdf)
+- [第18讲 几何光学三定律费马原理与成像（2026-11-17）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/university-physics-a2/L18_20261117.pdf)
+- [第19讲 厚透镜光学器件与杨氏双缝干涉（2026-11-19）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/university-physics-a2/L19_20261119.pdf)
+- [第20讲 薄膜干涉等倾等厚与迈克尔逊干涉仪（2026-11-24）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/university-physics-a2/L20_20261124.pdf)
+- [第21讲 光的衍射开篇与单缝夫琅禾费衍射（2026-11-26）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/university-physics-a2/L21_20261126.pdf)
+- [第22讲 光栅衍射分辨本领与X射线衍射（2026-12-01）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/university-physics-a2/L22_20261201.pdf)
+- [第23讲 菲涅耳衍射补遗与光的偏振（2026-12-03）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/university-physics-a2/L23_20261203.pdf)
+- [第24讲 双折射波片与偏振光干涉（2026-12-08）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/university-physics-a2/L24_20261208.pdf)
+- [第25讲 黑体辐射普朗克量子假说与光电效应（2026-12-10）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/university-physics-a2/L25_20261210.pdf)
+
 ## 分数构成
 
 - 期中 20% + 期末 40% + 平时 40%（加权赋分）；平时内部：作业 13% + 出勤 5% + 交流 2% + 小测（2~3 次）20%。

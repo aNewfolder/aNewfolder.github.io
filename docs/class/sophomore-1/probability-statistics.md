@@ -5,6 +5,24 @@
 
 ---
 
+## 讲义下载
+
+> 智云课堂总结讲义（PDF），按课次排列，点击下载。
+
+- [第1讲 课程导入-随机事件与概率（2026-09-16）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/probability-statistics/L01_20260916.pdf)
+- [第2讲 条件概率-全概率-贝叶斯-独立性（2026-09-23）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/probability-statistics/L02_20260923.pdf)
+- [第3讲 随机变量-离散分布-分布函数（2026-09-30）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/probability-statistics/L03_20260930.pdf)
+- [第4讲 连续型随机变量与三大分布（2026-10-10）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/probability-statistics/L04_20261010.pdf)
+- [第5讲 函数的分布与二维离散型（2026-10-14）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/probability-statistics/L05_20261014.pdf)
+- [第6讲 二维连续型随机变量与独立性（2026-10-21）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/probability-statistics/L06_20261021.pdf)
+- [第7讲 独立性收尾-卷积与最值-期望开篇（2026-10-28）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/probability-statistics/L07_20261028.pdf)
+- [第8讲 函数期望收尾-期望性质-方差（2026-11-04）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/probability-statistics/L08_20261104.pdf)
+- [第9讲 协方差与相关系数（2026-11-11）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/probability-statistics/L09_20261111.pdf)
+- [第10讲 大数定律与中心极限定理（2026-11-18）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/probability-statistics/L10_20261118.pdf)
+- [第11讲 三大抽样分布与正态总体抽样定理（2026-11-25）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/probability-statistics/L11_20261125.pdf)
+- [第12讲 矩估计与极大似然估计（2026-12-02）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/probability-statistics/L12_20261202.pdf)
+- [第13讲 相合性准则与区间估计（2026-12-09）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/probability-statistics/L13_20261209.pdf)
+
 ## 分数构成
 
 作业 25% + 到课 5% + 小测 20% + SPOC 10% + 期末 40%（2026.9.16 首课宣布）。其中 SPOC 含四个小测和一个讨论（黄炜）。

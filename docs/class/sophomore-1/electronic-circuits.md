@@ -5,6 +5,31 @@
 
 ---
 
+## 讲义下载
+
+> 智云课堂总结讲义（PDF），按课次排列，点击下载。
+
+- [第1讲 课程导论与电路模型化（2026-09-14）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/electronic-circuits/L01_20260914.pdf)
+- [第2讲 参考方向-功率属性与电路元件（2026-09-16）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/electronic-circuits/L02_20260916.pdf)
+- [第3讲 基尔霍夫定律与拓扑约束（2026-09-23）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/electronic-circuits/L03_20260923.pdf)
+- [第4讲 割集与等效变换、支路电流法（2026-09-28）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/electronic-circuits/L04_20260928.pdf)
+- [第5讲 回路电流法与节点电压法（2026-09-30）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/electronic-circuits/L05_20260930.pdf)
+- [第6讲 电路定理与正弦量入门（2026-10-10）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/electronic-circuits/L06_20261010.pdf)
+- [第7讲 相量法与正弦稳态分析（2026-10-12）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/electronic-circuits/L07_20261012.pdf)
+- [第8讲 谐振深化与互感耦合电路（2026-10-14）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/electronic-circuits/L08_20261014.pdf)
+- [第9讲 互感等效-三相电路-傅里叶级数（2026-10-21）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/electronic-circuits/L09_20261021.pdf)
+- [第10讲 非正弦稳态与换路定则（2026-10-26）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/electronic-circuits/L10_20261026.pdf)
+- [第11讲 一阶电路三要素法与非线性电阻（2026-10-28）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/electronic-circuits/L11_20261028.pdf)
+- [第12讲 模拟电路开篇-运算放大器与虚短虚断（2026-11-04）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/electronic-circuits/L12_20261104.pdf)
+- [第13讲 负反馈放大电路-深度负反馈与求和运算电路（2026-11-09）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/electronic-circuits/L13_20261109.pdf)
+- [第14讲 差分放大-积分微分与电流电压变换（2026-11-11）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/electronic-circuits/L14_20261111.pdf)
+- [第15讲 多级运放习题与PN结的形成（2026-11-18）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/electronic-circuits/L15_20261118.pdf)
+- [第16讲 二极管伏安特性与晶体管静态工作点（2026-11-23）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/electronic-circuits/L16_20261123.pdf)
+- [第17讲 放大电路交流通路与微变等效电路（2026-11-25）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/electronic-circuits/L17_20261125.pdf)
+- [第18讲 稳压管电路与放大电路分析习题课（2026-12-02）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/electronic-circuits/L18_20261202.pdf)
+- [第19讲 三种基本组态与频率响应（2026-12-07）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/electronic-circuits/L19_20261207.pdf)
+- [第20讲 差分放大收尾与电压比较器波形发生（2026-12-09）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/electronic-circuits/L20_20261209.pdf)
+
 ## 分数构成
 
 平时作业 25% + 实验 15% + 期末考试 60%（2026.9.14 首课宣布）。

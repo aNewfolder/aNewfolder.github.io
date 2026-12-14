@@ -5,6 +5,22 @@
 
 ---
 
+## 讲义下载
+
+> 智云课堂总结讲义（PDF），按课次排列，点击下载。
+
+- [第1讲 数学建模概论与PageRank模型（2026-09-27）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/math-modeling/L01_20260927.pdf)
+- [第2讲 PageRank的求解、投入产出模型与随机模型（2026-10-06）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/math-modeling/L02_20261006.pdf)
+- [第3讲 秘书问题的求解与差分方程、微分方程模型（2026-10-07）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/math-modeling/L03_20261007.pdf)
+- [第4讲 运筹学导论与数学规划建模（2026-10-11）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/math-modeling/L04_20261011.pdf)
+- [第5讲 数学规划案例与求解初步（2026-10-18）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/math-modeling/L05_20261018.pdf)
+- [第6讲 组合优化与计算复杂性初步（2026-11-01）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/math-modeling/L06_20261101.pdf)
+- [第7讲 NP完全性辨析与组合优化求解方法（2026-11-08）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/math-modeling/L07_20261108.pdf)
+- [第8讲 图论模型进阶：斯坦纳树、匹配、选址与着色（2026-11-15）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/math-modeling/L08_20261115.pdf)
+- [第9讲 图论收官与博弈论初步：拉姆齐数、割、网络流与纳什均衡（2026-11-21）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/math-modeling/L09_20261121.pdf)
+- [第10讲 博弈论进阶：极小极大定理、不动点证明、布雷斯悖论与纳什谈判（2026-11-29）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/math-modeling/L10_20261129.pdf)
+- [第11讲 回归预测专题与博弈论收官：塔木德破产分摊、棋类必胜策略、Chomp与稳定婚姻（2026-12-06）](https://kevin13579me-1422109417.cos.ap-shanghai.myqcloud.com/pdf/math-modeling/L11_20261206.pdf)
+
 ## 春一周
 ### 密码学-秘密共享
 Shamir 门限机制（t,n）
